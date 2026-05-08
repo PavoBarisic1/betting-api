@@ -2,6 +2,7 @@ package com.projekt1.betting_api.controller;
 
 import com.projekt1.betting_api.model.Kvota;
 import com.projekt1.betting_api.service.KvotaService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -13,6 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/dogadaji")
 @RequiredArgsConstructor
+@Tag(name = "Kvote", description = "Upravljanje kvotama za sportske događaje")
 public class KvotaController {
     private final KvotaService service;
 
