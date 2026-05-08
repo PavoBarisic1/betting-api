@@ -12,6 +12,10 @@ A RESTful API for managing sports betting events and odds, built with Java and S
 - Maven
 - Lombok
 
+## API Documentation
+
+Swagger UI is available at `http://localhost:8080/swagger-ui.html`
+
 ## Getting Started
 
 ### Prerequisites
