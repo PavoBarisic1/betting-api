@@ -102,3 +102,4 @@ src/main/java/com/projekt1/betting_api/
 ├── model/         # JPA entities and enums
 └── exception/     # Custom exceptions and global handler
 ```
+
